@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — TaskFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-container">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" />
+            <path
+              d="M7.5 12.5L10.5 15.5L16.5 9"
+              stroke="#FFFFFF"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <div>
+          <div class="brand-name">TaskFlow</div>
+          <div class="brand-tag">Project &amp; Task Management</div>
+        </div>
+      </div>
+
+      <h1 class="auth-title">Welcome back</h1>
+      <p class="auth-subtitle">Sign in to access your projects, tasks, and Kanban board.</p>
+
+      <div class="alert-banner alert-danger hidden" id="auth-error-banner" role="alert"></div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="login-email" class="form-label">
+            Email <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="email"
+            id="login-email"
+            class="form-control"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+          <p class="form-error hidden" id="login-email-error" role="alert"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password" class="form-label">
+            Password <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <input
+            type="password"
+            id="login-password"
+            class="form-control"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          />
+          <p class="form-error hidden" id="login-password-error" role="alert"></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary auth-submit-btn" id="login-submit-btn">
+          Log In
+        </button>
+      </form>
+
+      <p class="auth-footer-text">
+        Don't have an account?
+        <a href="/signup" class="auth-link">Create an account</a>
+      </p>
+    </div>
+  </main>
+
+  <script defer src="js/auth.js"></script>
+</body>
+</html>
